@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.3.2 — 2026-12-25
+
+Restore the previously selected Sol 6.2 routing profiles.
+
+- Recommend GPT-6.2 Sol High for coordination and GPT-6.2 Sol Medium for difficult implementation, substantive test design, and escalation.
+- Keep GPT-6 Luna Medium for narrow work and GPT-6.1 Terra Medium for ordinary bounded implementation. Preserve the existing failure diagnosis, correction limits, and handoff rules.
+- Retain the compact workflow, test-first acceptance, and five separate records for new substantial projects. This restores model choices without reverting later workflow improvements.
+- Update the Russian and English READMEs, installation guide, and model-routing example. Earlier releases remain unchanged.
+
+No new model benchmarks or subscription-usage measurements were run for this release. The restored profiles are user-selected based on prior comparisons; this is not a claim of universal superiority or guaranteed quota savings.
+
 ## 1.3.1 — 2026-11-28
 
 Restore Sol 6.1 routing and clarify the default project-document layout.

@@ -5,7 +5,7 @@ description: Turn a substantial software idea or complex feature into a specifie
 
 # AI Development Workflow
 
-The coordinator owns requirements, critical decisions, integration, and final acceptance. Recommend GPT-6.1 Sol High before starting and keep the model the user selected. Git is optional. Pushes, pull requests, merges, deployments, and other external writes require explicit user authorization.
+The coordinator owns requirements, critical decisions, integration, and final acceptance. Recommend GPT-6.2 Sol High before starting and keep the model the user selected. Git is optional. Pushes, pull requests, merges, deployments, and other external writes require explicit user authorization.
 
 ## Discover and confirm
 

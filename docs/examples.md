@@ -44,7 +44,7 @@ If the CSV is intended for a particular application, verify that it opens there,
 
 ## Как выбирается исполнитель / How the coordinator picks a worker
 
-Профили: координатор — GPT-6.1 Sol High; Luna Medium — узкие задачи; Terra 6.1 Medium — обычная реализация; Sol 6.1 Medium — сложная работа и эскалация. / Profiles: GPT-6.1 Sol High coordinator, Luna Medium for narrow work, Terra 6.1 Medium for routine implementation, and Sol 6.1 Medium for difficult work or escalation.
+Профили: координатор — GPT-6.2 Sol High; Luna Medium — узкие задачи; Terra 6.1 Medium — обычная реализация; Sol 6.2 Medium — сложная работа и эскалация. / Profiles: GPT-6.2 Sol High coordinator, Luna Medium for narrow work, Terra 6.1 Medium for routine implementation, and Sol 6.2 Medium for difficult work or escalation.
 
 В примере с CSV координатор может поручить Luna Medium найти текущие тесты, а Terra Medium — реализовать согласованные правила экспорта. Если экспорт требует согласованного снимка данных во время параллельных изменений, Sol Medium можно сразу поручить проектирование проверок и реализацию этой части. Если обычный экспорт не проходит тест, координатор сначала сверяет ожидаемый результат с требованиями и решает, достаточно ли локальной доработки.
 

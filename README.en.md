@@ -31,10 +31,10 @@ Ask Codex:
 
 ```text
 $skill-installer Install skills/ai-development-workflow, skills/grilling,
-and skills/domain-modeling from Lizard51/ai-development-workflow at tag v1.3.1.
+and skills/domain-modeling from Lizard51/ai-development-workflow at tag v1.3.2.
 ```
 
-Select GPT-6.1 Sol with High reasoning for coordination if available, then start a task:
+Select GPT-6.2 Sol with High reasoning for coordination if available, then start a task:
 
 ```text
 $ai-development-workflow
@@ -52,18 +52,18 @@ If the skills do not appear, restart Codex. See [manual and project-local instal
 | [`grilling`](skills/grilling/SKILL.md) | Required requirements interview | Matt Pocock |
 | [`domain-modeling`](skills/domain-modeling/SKILL.md) | Conditional domain glossary and ADR guidance | Matt Pocock |
 
-Current release: [v1.3.1](https://github.com/Lizard51/ai-development-workflow/releases/tag/v1.3.1). [All releases](https://github.com/Lizard51/ai-development-workflow/releases).
+Current release: [v1.3.2](https://github.com/Lizard51/ai-development-workflow/releases/tag/v1.3.2). [All releases](https://github.com/Lizard51/ai-development-workflow/releases).
 
-Version 1.3.1 restores Sol 6.1 profiles and starts new substantial projects with five separate documents. Terra Medium and evidence-based escalation remain available. See the [changelog](CHANGELOG.md#131--2026-11-28).
+Version 1.3.2 restores the previous Sol 6.2 High coordinator and Sol 6.2 Medium difficult-work profiles. Luna Medium, Terra 6.1 Medium, evidence-based escalation, and separate records for new substantial projects remain in place. See the [changelog](CHANGELOG.md#132--2026-12-25).
 
 ## Model profiles and runtime requirements
 
 | Model | Effort | When to choose it |
 | --- | --- | --- |
-| GPT-6.1 Sol | High | Coordination, architecture decisions, and final acceptance |
+| GPT-6.2 Sol | High | Coordination, architecture decisions, and final acceptance |
 | GPT-6 Luna | Medium | Fact-finding and small edits with straightforward checks |
 | GPT-6.1 Terra | Medium | Routine implementation with clear requirements and independent checks |
-| GPT-6.1 Sol | Medium | Difficult implementation, test design, and escalation |
+| GPT-6.2 Sol | Medium | Difficult implementation, test design, and escalation |
 
 The coordinator can assign difficult work directly to Sol Medium. When Terra's work fails a check, the coordinator diagnoses the cause first. A local defect can get one bounded correction. A substantial or recurring defect can go to Sol Medium with the existing changes and check results.
 
