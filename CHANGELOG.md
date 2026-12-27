@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0 — 2026-12-27
+
+- Add GPT-6.3 Astra High as a selective advisor for repeated misunderstandings, stalled fixes, unexplained discrepancies and material uncertainty before costly decisions.
+- Start with one read-only consultation using original evidence and a focused question. Verify advice before applying it and assign implementation separately.
+- Route direct audio and video assessment to Astra when the model, tools and recording are accessible. Report actual coverage and limitations. Use Sound by default for original music, respecting the chosen workflow.
+- Account for consultation, rework and verification in task costs. Mark unavailable measurements as unknown.
+- Update both READMEs, installation instructions and examples.
+
 ## 1.3.2 — 2026-12-25
 
 Restore the previously selected Sol 6.2 routing profiles.

@@ -13,7 +13,7 @@ skills/domain-modeling. If a skill already exists, preserve it and explain
 the version conflict instead of overwriting it.
 ```
 
-Для воспроизводимой установки укажите тег `v1.3.2`. / Use tag `v1.3.2` to install a fixed version.
+Для воспроизводимой установки укажите тег `v1.4.0`. / Use tag `v1.4.0` to install a fixed version.
 
 Предыдущие версии доступны на [странице релизов](https://github.com/Lizard51/ai-development-workflow/releases). / Earlier versions are available on the [releases page](https://github.com/Lizard51/ai-development-workflow/releases).
 
@@ -22,7 +22,7 @@ the version conflict instead of overwriting it.
 Скачайте исходники со [страницы релизов](https://github.com/Lizard51/ai-development-workflow/releases) либо клонируйте:
 
 ```sh
-git clone --branch v1.3.2 --depth 1 https://github.com/Lizard51/ai-development-workflow.git
+git clone --branch v1.4.0 --depth 1 https://github.com/Lizard51/ai-development-workflow.git
 ```
 
 Для одного проекта скопируйте три папки из `skills/` в `.agents/skills/` внутри нужного проекта. Для пользовательской установки скопируйте их в `~/.agents/skills/`.
@@ -52,9 +52,13 @@ Copy each complete skill folder, not just its entrypoint. Compare existing insta
 
 Compare `skills/ai-development-workflow/` from the new tag with your installed copy. Save a backup and apply the changes in the original installation directory. Existing `grilling` and `domain-modeling` copies from v1.1.0 can stay in place.
 
-После обновления до v1.3.2 существующие документы проекта остаются на своих местах. В новом крупном проекте до реализации создаются отдельные SPEC, PLAN, TASKS, STATUS и VALIDATION; для небольшого объёма работ роли можно объединять. Рекомендуемый координатор — GPT-6.2 Sol High, сложный исполнитель — GPT-6.2 Sol Medium; Luna Medium и Terra 6.1 Medium сохраняются.
+После обновления до v1.4.0 существующие документы проекта остаются на своих местах. В новом крупном проекте до реализации создаются отдельные SPEC, PLAN, TASKS, STATUS и VALIDATION; для небольшого объёма работ роли можно объединять. Рекомендуемый координатор — GPT-6.2 Sol High, сложный исполнитель — GPT-6.2 Sol Medium; Luna Medium и Terra 6.1 Medium сохраняются.
 
-After upgrading to v1.3.2, keep existing project documents in place. New substantial projects start with separate SPEC, PLAN, TASKS, STATUS, and VALIDATION files before implementation; small scoped work can combine roles. Recommended profiles are GPT-6.2 Sol High for coordination and GPT-6.2 Sol Medium for difficult implementation, alongside Luna Medium and Terra 6.1 Medium.
+After upgrading to v1.4.0, keep existing project documents in place. New substantial projects start with separate SPEC, PLAN, TASKS, STATUS, and VALIDATION files before implementation; small scoped work can combine roles. Recommended profiles are GPT-6.2 Sol High for coordination and GPT-6.2 Sol Medium for difficult implementation, alongside Luna Medium and Terra 6.1 Medium.
+
+Для консультации нужен доступ к GPT-6.3 Astra High. Для анализа записи проверьте, может ли инструмент передать модели звук или видео. При недоступности координатор сообщает об ограничении и продолжает доступную работу.
+
+Consultation requires GPT-6.3 Astra High. For media assessment, verify that the tool can deliver audio or video to the model. If unavailable, the coordinator reports the limitation and continues with what is feasible.
 
 ## Проверка / Check
 

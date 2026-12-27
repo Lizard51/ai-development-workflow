@@ -31,7 +31,7 @@ Ask Codex:
 
 ```text
 $skill-installer Install skills/ai-development-workflow, skills/grilling,
-and skills/domain-modeling from Lizard51/ai-development-workflow at tag v1.3.2.
+and skills/domain-modeling from Lizard51/ai-development-workflow at tag v1.4.0.
 ```
 
 Select GPT-6.2 Sol with High reasoning for coordination if available, then start a task:
@@ -52,9 +52,9 @@ If the skills do not appear, restart Codex. See [manual and project-local instal
 | [`grilling`](skills/grilling/SKILL.md) | Required requirements interview | Matt Pocock |
 | [`domain-modeling`](skills/domain-modeling/SKILL.md) | Conditional domain glossary and ADR guidance | Matt Pocock |
 
-Current release: [v1.3.2](https://github.com/Lizard51/ai-development-workflow/releases/tag/v1.3.2). [All releases](https://github.com/Lizard51/ai-development-workflow/releases).
+Current release: [v1.4.0](https://github.com/Lizard51/ai-development-workflow/releases/tag/v1.4.0). [All releases](https://github.com/Lizard51/ai-development-workflow/releases).
 
-Version 1.3.2 restores the previous Sol 6.2 High coordinator and Sol 6.2 Medium difficult-work profiles. Luna Medium, Terra 6.1 Medium, evidence-based escalation, and separate records for new substantial projects remain in place. See the [changelog](CHANGELOG.md#132--2026-12-25).
+Version 1.4.0 adds GPT-6.3 Astra High for selective diagnostic advice and direct audio or video assessment when the recording is accessible. See the [changelog](CHANGELOG.md#140--2026-12-27).
 
 ## Model profiles and runtime requirements
 
@@ -64,6 +64,7 @@ Version 1.3.2 restores the previous Sol 6.2 High coordinator and Sol 6.2 Medium 
 | GPT-6 Luna | Medium | Fact-finding and small edits with straightforward checks |
 | GPT-6.1 Terra | Medium | Routine implementation with clear requirements and independent checks |
 | GPT-6.2 Sol | Medium | Difficult implementation, test design, and escalation |
+| GPT-6.3 Astra | High | Advice on specific obstacles, audio and video assessment |
 
 The coordinator can assign difficult work directly to Sol Medium. When Terra's work fails a check, the coordinator diagnoses the cause first. A local defect can get one bounded correction. A substantial or recurring defect can go to Sol Medium with the existing changes and check results.
 

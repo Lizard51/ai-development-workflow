@@ -50,6 +50,16 @@ If the CSV is intended for a particular application, verify that it opens there,
 
 For the CSV example, Luna Medium can locate the existing tests and Terra Medium can implement the agreed export behavior. If the export must read a consistent snapshot while data changes concurrently, the coordinator can assign the test design and implementation for that part directly to Sol Medium. If a routine export test fails, the coordinator checks the expected result against the requirements before deciding whether a local correction is enough.
 
+## Консультация и анализ записи / Advice and media assessment
+
+Если тесты экспорта проходят, а программа открывает CSV с неверными столбцами, координатор сначала проверяет разделитель и настройки импорта. Если причина неизвестна и следующую проверку предложить не удаётся, он передаёт Astra исходное требование, пример файла, наблюдаемый результат и уже выполненные проверки. Советник предлагает способ различить возможные причины. Координатор проверяет его до исправления.
+
+If export tests pass but the target application shows the wrong columns, check the delimiter and import settings first. If the discrepancy remains unexplained and no diagnostic check is apparent, give Astra the original requirement, sample file, observed result and prior checks. Verify the proposed diagnosis before editing.
+
+Для оценки рассинхронизации звука и движения в записи игры координатор сразу выбирает Astra. Он проверяет доступ к обеим дорожкам и указывает проверенный отрезок. По одним кадрам можно оценить только изображение.
+
+For a game recording with suspected audio lag, use Astra directly. Confirm access to sound and video and report the interval examined. Frames alone support visual findings only.
+
 ## Среда без субагентов / Without delegation
 
 ```text

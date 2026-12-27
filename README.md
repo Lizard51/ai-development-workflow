@@ -32,7 +32,7 @@
 
 ```text
 $skill-installer Установи из репозитория Lizard51/ai-development-workflow
-по тегу v1.3.2 скиллы skills/ai-development-workflow, skills/grilling и skills/domain-modeling.
+по тегу v1.4.0 скиллы skills/ai-development-workflow, skills/grilling и skills/domain-modeling.
 ```
 
 Выберите GPT-6.2 Sol с усилием High для координации, если этот профиль доступен, и начните задачу:
@@ -63,9 +63,9 @@ $ai-development-workflow
 
 В дальнейшей работе агент обновляет существующие разделы: подробное требование хранится в одном месте, статусы и задачи ссылаются на него. Устаревшие формулировки заменяются; новые планы, handoff и отчёты не создаются для каждого чата. История читается по необходимости. См. [правила сопровождения документации](skills/ai-development-workflow/references/documentation.md).
 
-Текущий релиз — [v1.3.2](https://github.com/Lizard51/ai-development-workflow/releases/tag/v1.3.2). [Все версии](https://github.com/Lizard51/ai-development-workflow/releases).
+Текущий релиз — [v1.4.0](https://github.com/Lizard51/ai-development-workflow/releases/tag/v1.4.0). [Все версии](https://github.com/Lizard51/ai-development-workflow/releases).
 
-В v1.3.2 возвращена прежняя схема с Sol 6.2 High для координации и Sol 6.2 Medium для сложной реализации. Luna Medium, Terra 6.1 Medium, эскалация по результатам проверки и отдельные документы нового крупного проекта сохранены. [Подробнее в журнале изменений](CHANGELOG.md#132--2026-12-25).
+В v1.4.0 координатор может обратиться к GPT-6.3 Astra High за независимой диагностикой. Для оценки звука или видео он выбирает Astra сразу, если модель может получить запись. [История изменений](CHANGELOG.md#140--2026-12-27).
 
 ## Модели и ограничения
 
@@ -75,6 +75,7 @@ $ai-development-workflow
 | GPT-6 Luna | Medium | Поиск фактов и небольшие правки с простой проверкой |
 | GPT-6.1 Terra | Medium | Обычная реализация с ясными требованиями и проверками |
 | GPT-6.2 Sol | Medium | Сложная реализация, проектирование тестов и эскалация |
+| GPT-6.3 Astra | High | Консультация при конкретном затруднении, анализ аудио и видео |
 
 Координатор может сразу отдать сложную задачу Sol Medium. Если работа Terra не проходит проверку, координатор сначала выясняет причину. Для локального дефекта возможна одна ограниченная доработка. Существенную или повторную ошибку можно передать Sol Medium вместе с текущими изменениями и результатами проверок.
 
