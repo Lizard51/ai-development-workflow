@@ -13,7 +13,7 @@ skills/domain-modeling. If a skill already exists, preserve it and explain
 the version conflict instead of overwriting it.
 ```
 
-Для воспроизводимой установки укажите тег `v1.4.0`. / Use tag `v1.4.0` to install a fixed version.
+Для актуального состояния используйте ветку `main`; тег `v1.4.0` остаётся последним опубликованным фиксированным релизом и не содержит изменений после релиза. / Use `main` for the latest snapshot; tag `v1.4.0` remains the latest published fixed release and excludes subsequent changes.
 
 Предыдущие версии доступны на [странице релизов](https://github.com/Lizard51/ai-development-workflow/releases). / Earlier versions are available on the [releases page](https://github.com/Lizard51/ai-development-workflow/releases).
 
@@ -22,7 +22,7 @@ the version conflict instead of overwriting it.
 Скачайте исходники со [страницы релизов](https://github.com/Lizard51/ai-development-workflow/releases) либо клонируйте:
 
 ```sh
-git clone --branch v1.4.0 --depth 1 https://github.com/Lizard51/ai-development-workflow.git
+git clone --branch main --depth 1 https://github.com/Lizard51/ai-development-workflow.git
 ```
 
 Для одного проекта скопируйте три папки из `skills/` в `.agents/skills/` внутри нужного проекта. Для пользовательской установки скопируйте их в `~/.agents/skills/`.
@@ -48,13 +48,17 @@ Copy each complete skill folder, not just its entrypoint. Compare existing insta
 
 ## Обновление / Upgrading
 
-Сравните `skills/ai-development-workflow/` из нового тега с установленным навыком. Сохраните копию и перенесите изменения в исходное место установки. Обновление затрагивает основной навык. Если `grilling` и `domain-modeling` уже установлены из v1.1.0, их можно оставить.
+Сравните `skills/ai-development-workflow/` из актуальной ветки `main` или выбранного тега с установленным навыком. Сохраните копию и перенесите изменения в исходное место установки. Обновление затрагивает основной навык. Если `grilling` и `domain-modeling` уже установлены из v1.1.0, их можно оставить.
 
-Compare `skills/ai-development-workflow/` from the new tag with your installed copy. Save a backup and apply the changes in the original installation directory. Existing `grilling` and `domain-modeling` copies from v1.1.0 can stay in place.
+Compare `skills/ai-development-workflow/` from the current `main` branch or a selected tag with your installed copy. Save a backup and apply the changes in the original installation directory. Existing `grilling` and `domain-modeling` copies from v1.1.0 can stay in place.
 
 После обновления до v1.4.0 существующие документы проекта остаются на своих местах. В новом крупном проекте до реализации создаются отдельные SPEC, PLAN, TASKS, STATUS и VALIDATION; для небольшого объёма работ роли можно объединять. Рекомендуемый координатор — GPT-6.2 Sol High, сложный исполнитель — GPT-6.2 Sol Medium; Luna Medium и Terra 6.1 Medium сохраняются.
 
 After upgrading to v1.4.0, keep existing project documents in place. New substantial projects start with separate SPEC, PLAN, TASKS, STATUS, and VALIDATION files before implementation; small scoped work can combine roles. Recommended profiles are GPT-6.2 Sol High for coordination and GPT-6.2 Sol Medium for difficult implementation, alongside Luna Medium and Terra 6.1 Medium.
+
+В ветке `main` добавлены правила безопасной оптимизации хранения после явного закрытия всего проекта и уточнения приёмочных тестов. При обновлении перенесите весь каталог `references/`, включая новый `storage.md`. Успешная отдельная задача не разрешает очистку проекта.
+
+The `main` branch adds safe storage optimization after explicit project closure and clarified acceptance-test rules. Copy the full `references/` directory, including the new `storage.md`. Completion of a single task does not authorize project cleanup.
 
 Для консультации нужен доступ к GPT-6.3 Astra High. Для анализа записи проверьте, может ли инструмент передать модели звук или видео. При недоступности координатор сообщает об ограничении и продолжает доступную работу.
 

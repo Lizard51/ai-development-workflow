@@ -17,7 +17,7 @@ GitHub Actions runs the same package validator on Linux and Windows with Python 
 ## Checked
 
 - YAML frontmatter, skill names, descriptions, and UI metadata.
-- Required workflow references, all five templates, and bundled dependency files/licenses.
+- Required workflow references, including project-close storage guidance, all five templates, and bundled dependency files/licenses.
 - Relative Markdown links and fragment targets outside fenced code examples.
 - UTF-8 readability, private workstation path patterns, and common credential patterns.
 

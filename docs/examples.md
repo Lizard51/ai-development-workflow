@@ -69,3 +69,18 @@ $ai-development-workflow
 ```
 
 Основной агент выполняет работу последовательно, сохраняя требования, тесты и итоговую проверку. / The coordinator works sequentially while preserving the contract and verification steps.
+
+## Завершение проекта / Closing a project
+
+```text
+$ai-development-workflow
+Проект полностью завершён. Проверь итоговый результат, найди крупные
+временные и архивные материалы, предложи безопасную оптимизацию хранения.
+Сохрани исходники, переиспользуемые материалы и способ восстановления.
+```
+
+Ожидается инвентаризация и проверка результата до очистки. Агент предлагает точный состав архива и удаляемых файлов, согласует область, проверяет архив по хешам и восстанавливает образец в отдельную папку. Только после этого возможны разрешённые перемещения или удаления. Итоговые пути, способ восстановления и измеренная экономия фиксируются в существующих записях. Если пользователь закончил лишь одну функцию, проект не закрыт.
+
+Expected: inventory and validate the deliverable, preserve reusable sources, identify exact archive and cleanup scope, verify the archive and restore a sample before any authorized relocation or removal, and update existing handoff records with recovery instructions and measured savings. Completing a single feature does not trigger project closure.
+
+For an already-working feature, verify the public entry point and report red as not applicable; do not break working behavior to manufacture a failing test. If testing is blocked, report the exact impediment and available alternative evidence instead of claiming red/green success.

@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased — 2027-01-02
+
+- Add an explicit project-close storage optimization reference for preserving working and reusable materials, verified archives, recovery paths, scoped authorization and measured savings.
+- Clarify that successful delivery or feature completion does not close the whole project; only the user decides.
+- Clarify acceptance-test baseline, already-satisfied behavior, blocked execution, frozen test oracles, and concurrency/atomicity schedules. Avoid manufacturing failing tests or reporting unverified red/green outcomes.
+- Prefer the smallest complete implementation and preserve a bounded before-state when version control is unavailable.
+- Update both READMEs, installation and examples; require the storage reference in the package validator.
+
+No new tagged release or end-to-end model behavior benchmark is claimed.
+
 ## 1.4.0 — 2026-12-27
 
 - Add GPT-6.3 Astra High as a selective advisor for repeated misunderstandings, stalled fixes, unexplained discrepancies and material uncertainty before costly decisions.
